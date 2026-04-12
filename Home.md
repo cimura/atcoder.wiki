@@ -6,3 +6,5 @@ Welcome to the atcoder wiki!
 [[注意事項]]
 
 [[ヒント]]
+
+[[頻出問題集]]
