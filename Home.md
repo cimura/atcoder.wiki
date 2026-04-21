@@ -11,3 +11,4 @@ Welcome to the atcoder wiki!
 
 ## カテゴリー別
 - [[グラフ理論]]
+- [[ランレングス圧縮]]
