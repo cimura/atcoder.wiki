@@ -2,6 +2,7 @@ Welcome to the atcoder wiki!
 ---
 
 [[頻出問題集]]
+[[良問]]
 
 ## C++について
 - [[データ構造]]
